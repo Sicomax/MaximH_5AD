@@ -204,7 +204,7 @@ namespace Oef17_ProjectStringFuncties_MaximH
                     Console.ReadKey();
                 }
             } while (_keuze != 3);
-
+ 
         }
     }
 }
