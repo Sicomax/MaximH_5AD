@@ -92,7 +92,7 @@ namespace Oef28_ProjectVanAI_MaximH
                     Console.Clear();
 
                     Console.WriteLine("U heeft geen geldige invoer.");
-                    Console.WriteLine("Druk op enter om terug naar het menu te gaan.");
+                    Console.WriteLine("\nDruk op enter om terug naar het menu te gaan.");
                     Console.ReadKey();
                 }
             }
